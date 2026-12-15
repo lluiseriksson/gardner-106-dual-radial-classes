@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+lean/.lake/
+paper/main.aux
+paper/main.log
+paper/main.out

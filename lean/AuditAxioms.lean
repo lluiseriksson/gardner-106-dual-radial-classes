@@ -1,0 +1,30 @@
+import Gardner106
+
+#print axioms Gardner106.newton_hankel_det
+#print axioms Gardner106.cramer_e1_identity
+#print axioms Gardner106.cramer_e2_identity
+#print axioms Gardner106.e2_pow_identity
+#print axioms Gardner106.waring_d2
+#print axioms Gardner106.waring_d3
+#print axioms Gardner106.waring_d4
+#print axioms Gardner106.waring_d5
+#print axioms Gardner106.ellipsoid_odd_poly_d1
+#print axioms Gardner106.ellipsoid_even_poly_d2
+#print axioms Gardner106.ellipsoid_odd_poly_d3
+#print axioms Gardner106.ellipsoid_even_poly_d4
+#print axioms Gardner106.ladder_down_zero_locus
+#print axioms Gardner106.ladder_up_zero_locus
+#print axioms Gardner106.ladder_p1_no_barriers
+#print axioms Gardner106.ladder_intersection_no_barriers
+#print axioms Gardner106.chebyshev_ladder_m0
+#print axioms Gardner106.chebyshev_ladder_m1
+#print axioms Gardner106.chebyshev_ladder_m2
+#print axioms Gardner106.chebyshev_ladder_m3
+#print axioms Gardner106.legendre_ladder_m2
+#print axioms Gardner106.legendre_ladder_m3
+#print axioms Gardner106.odd_double_fact_pos
+#print axioms Gardner106.nonconvexity_witness_p1
+#print axioms Gardner106.nonconvexity_witness_p2
+#print axioms Gardner106.nonconvexity_witness_pmhalf
+#print axioms Gardner106.convexity_p_minus1
+#print axioms Gardner106.triangle_centroid_zero
