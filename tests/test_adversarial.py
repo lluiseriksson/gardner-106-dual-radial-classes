@@ -1,6 +1,6 @@
 """
 Adversarial pytest suite (-W error) for the dual Schneider-Schuster density
-theorem (Gardner AIM 2006 Problem 1.06).
+theorem (Gardner AIM 2007 Problem 1.06).
 """
 
 import pathlib

@@ -1,6 +1,6 @@
 /-
   Pure Init-only Lean 4.36.0 formalization of the algebraic core of the
-  Dual Schneider-Schuster Density Theorem (Gardner AIM 2006 Problem 1.06).
+  Dual Schneider-Schuster Density Theorem (Gardner AIM 2007 Problem 1.06).
   Zero Mathlib, zero sorry, zero admit, zero native_decide, zero Classical.choice.
   Every theorem depends on at most {propext, Quot.sound}.
 -/

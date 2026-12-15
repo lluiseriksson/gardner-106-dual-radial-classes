@@ -1,6 +1,6 @@
 """
 Exact zero-float rational verification suite for the dual Schneider-Schuster
-density theorem (Gardner AIM 2006 Problem 1.06) across L_p-radial classes,
+density theorem (Gardner AIM 2007 Problem 1.06) across L_p-radial classes,
 generalized intersection-body classes, and linear/affine obstruction loci.
 
 AST purity: 0 float literals, 0 float() calls, 0 floating-point library imports.

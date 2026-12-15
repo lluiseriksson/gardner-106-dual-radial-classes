@@ -1,6 +1,6 @@
 """
 50-digit high-precision mpmath verification suite for the dual Schneider-Schuster
-density theorem (Gardner AIM 2006 Problem 1.06).
+density theorem (Gardner AIM 2007 Problem 1.06).
 """
 
 import mpmath as mp

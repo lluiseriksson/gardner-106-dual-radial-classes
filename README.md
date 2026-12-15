@@ -1,9 +1,9 @@
-# Dual Schneider-Schuster Density Theorems for $L_p$-Radial Classes (Gardner AIM 2006 Problem 1.06)
+# Dual Schneider-Schuster Density Theorems for $L_p$-Radial Classes (Gardner AIM 2007 Problem 1.06)
 
 **Author:** Lluis Eriksson
 **License:** MIT
 
-This repository contains the complete manuscript and multi-layer verification suite resolving Problem 1.06 of Richard J. Gardner from the 2006 AIM Problem List (*Fourier Analytic Methods in Convex Geometry*), dualizing the Schneider-Schuster (2007) density theorem for rotation-invariant Minkowski classes to $L_p$-radial classes, generalized intersection bodies, and exact linear and affine obstruction loci across all dimensions $n \ge 2$ and all $p \in \mathbb{R} \setminus \{0\}$.
+This repository contains the complete manuscript and multi-layer verification suite resolving Problem 1.06 of Richard J. Gardner from the 2007 AIM Problem List (*Fourier Analytic Methods in Convex Geometry*), dualizing the Schneider-Schuster (2007) density theorem for rotation-invariant Minkowski classes to $L_p$-radial classes, intersection-body radial classes, and positive-measure affine ellipsoid rigidity across all dimensions $n \ge 2$ and all $p \in \mathbb{R} \setminus \{0\}$.
 
 ## Repository Structure
 
